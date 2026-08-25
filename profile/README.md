@@ -15,19 +15,3 @@
 [Termos de Serviço](https://seu-dominio.com)
 
 <div align="center">
-
-
-### Divisões do Grupo
-Nossa organização atua como uma franquia mãe, gerenciando marcas independentes e focadas em nichos específicos.
-
-[Kataka Network](https://github.com/KatakaNetwork)
-•
-[Termos de Serviço](https://seu-dominio.com)
-
-<div>
-  
----
-  
-> [!NOTE]
-> Este bloco ganha um destaque sutil que se adapta perfeitamente ao tema escuro.
-
